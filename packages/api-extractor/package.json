@@ -55,7 +55,7 @@
 		"resolve": "~1.22.12",
 		"semver": "~7.7.4",
 		"source-map": "~0.6.1",
-		"typescript": "npm:@typescript/typescript6@~6.0.2"
+		"typescript": "~7.1.1-rc"
 	},
 	"devDependencies": {
 		"@types/node": "^24.13.3",
@@ -65,8 +65,6 @@
 		"eslint-config-neon": "^0.5.4",
 		"oxfmt": "^0.78.0",
 		"oxlint": "^1.93.0",
-		"terser": "^5.51.2",
-		"turbo": "^2.11.11",
-		"typescript-native": "npm:typescript@~7.0.2"
+		"turbo": "^2.11.11"
 	}
 }

@@ -90,7 +90,7 @@
     "oxlint": "^1.93.0",
     "tstyche": "^7.2.4",
     "turbo": "^2.11.11",
-    "typescript": "~7.0.2"
+    "typescript": "~7.1.1-rc"
   },
   "engines": {
     "node": ">=24.17.0"

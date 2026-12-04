@@ -88,7 +88,7 @@
 		"shiki": "^4.6.0",
 		"tailwindcss": "^4.3.5",
 		"turbo": "^2.11.11",
-		"typescript": "~7.0.2",
+		"typescript": "~7.1.1-rc",
 		"vercel": "^65.16.0",
 		"wrangler": "^4.162.0"
 	},
